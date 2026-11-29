@@ -110,5 +110,15 @@ public class AppTest {
         Assert.assertTrue(message.getText().equalsIgnoreCase("THANKYOU FOR THE ORDER."));
 
         driver.quit();
-    }
+        
+        WebDriver driver = new ChromeDriver();\
+        driver.get("URL";
+        driver.manage().timeout().implicitelywait(Duration.ofSeconds(10));
+        driver.findElement(By.id("username")).sendKeys(("psdsdsd");
+        driver.findElement(By.id("password")).sendKeys("assdd");
+        
+        
+        
+        
+        }
 }
